@@ -1,0 +1,6 @@
+{
+  "name": "Dollar Savings Tracker",
+  "description": "A simple tracker to visualize savings goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
